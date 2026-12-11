@@ -42,7 +42,7 @@ The Foundix website is maintained separately under the `Foundix-tech` organizati
 
 ### KaziLink
 
-`MuhTech/Kazilink` is canonical. The privacy-first CV-to-job matching utility and its Vitest tests have been ported from `kazilink-connect` in PR #22. Wait for CI and review before merging. Continue checking the old repository for unique job ingestion, database migrations, integrations, and deployment workflows before archiving it.
+`MuhTech/Kazilink` is canonical. The privacy-first CV-to-job matching utility and its Vitest tests have been ported from `kazilink-connect` and merged into the canonical repository after CI passed. Continue checking the old repository for unique job ingestion, database migrations, integrations, and deployment workflows before archiving it.
 
 ### WhatsApp bot family
 

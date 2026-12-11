@@ -66,6 +66,21 @@ Before archiving any repository:
 ## Known limitations and open work
 
 - Repository deletion/archiving is not currently available through the connected GitHub actions used for this maintenance.
-- `AI-Business-OS` needs a lockfile-safe dependency repair before its lint pipeline can be trusted.
-- `SOKO` CI is green, but CI success does not mean marketplace production readiness.
-- `Kazilink` PR #22 is pending CI/review.
+- `AI-Business-OS` has a confirmed CI failure: `packages/config/eslint-preset.js` references `@typescript-eslint/parser` and `@typescript-eslint/eslint-plugin`, but the shared config package does not declare them. The lockfile must be regenerated with the dependency fix. Branch creation through the connected GitHub action returned HTTP 422, so no unreviewed change was pushed to its protected repository.
+- `SOKO` development-branch CI passed (typecheck, lint, build). Its foundation PR #1 remains draft; the default `main` branch currently contains only a minimal placeholder, so do not call the marketplace production-ready or merge the draft foundation.
+- `Kazilink` PR #22, which ports CV matching and tests from `kazilink-connect`, is merged after CI passed.
+- `login-ui` PR #2 is merged after its new lint/build CI passed. Its Reqres + localStorage login remains a demonstration only, not production authentication.
+- `AI` PR #1 is merged: it now has a root project index and ignores generated files; a tracked Python bytecode artifact was removed. Its two subprojects remain prototypes and have no repository-wide CI yet.
+- Most of the smaller repositories still lack CI workflows and standard contribution/security documents. The WhatsApp bot family is not consolidated because the projects are distinct upstream codebases with different features and licenses.
+
+
+## Audit snapshot (2026-12-11)
+
+- 17 repositories were inventoried under the `MuhTech` owner.
+- No live `.env` files were found in the latest recursive path inventory. This is a path-level check, not proof that no secrets exist in Git history or in ordinary source files.
+- `Kazilink` and `kazilink-connect` contain `.env.example` templates only in the current tree. The old duplicate's tracked `.env` was removed in the earlier cleanup.
+- `AI` had a tracked Python bytecode file; it has now been removed and root ignore rules prevent recurrence.
+- `login-ui` has a new README, CONTRIBUTING guide, SECURITY policy, and CI workflow. CI passed on the merged PR.
+- `hermit-md` and `Phoenix-MD` remain inaccessible because GitHub reports repository-level Terms of Service blocks. No changes were attempted.
+- `Whatsapp-Bot` contains an uploaded ZIP archive at the repository root. Review whether it is needed before removing it; it may be a source/session bundle.
+- `SOKO` application code currently lives on `development`, not the minimal `main` tree. Its draft PR is intentionally left unmerged pending production work.

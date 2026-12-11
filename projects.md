@@ -6,7 +6,7 @@ This is the current index of maintained products and supporting repositories.
 
 - **[KaziLink Tanzania](https://github.com/MuhTech/Kazilink)**: bilingual job discovery and career platform. Canonical repository.
 - **[SOKO](https://github.com/MuhTech/SOKO)**: marketplace platform. CI stabilized; production payment, vendor, delivery, and operations work remains.
-- **[AI Business OS Africa](https://github.com/MuhTech/AI-Business-OS)**: AI-powered business operations platform. Active development; CI dependency repair pending.
+- **[AI Business OS Africa](https://github.com/MuhTech/AI-Business-OS)**: AI-powered business operations platform. Active development; CI currently fails because shared TypeScript ESLint dependencies are missing from the workspace package and lockfile repair is pending.
 
 ## Trading and finance technology
 
@@ -21,8 +21,8 @@ This is the current index of maintained products and supporting repositories.
 
 ## AI and supporting projects
 
-- **[AI](https://github.com/MuhTech/AI)**: AI experiments and supporting work.
-- **[login-ui](https://github.com/MuhTech/login-ui)**: authentication UI project.
+- **[AI](https://github.com/MuhTech/AI)**: workspace for the AI4Health frontend experiment and a small FastAPI API experiment. Not production healthcare software.
+- **[login-ui](https://github.com/MuhTech/login-ui)**: React login-flow demo. Uses a public demo API and localStorage; not production authentication.
 
 ## WhatsApp bot projects
 
